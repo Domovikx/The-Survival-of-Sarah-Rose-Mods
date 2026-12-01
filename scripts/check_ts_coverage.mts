@@ -76,7 +76,7 @@ const reports: Report[] = [
   report(
     "installer (.ts/.tsx)",
     tscFiles(["--noEmit", "-p", "installer/tsconfig.json"]),
-    walk(join(ROOT, "installer"), [".ts", ".tsx", ".mts"], ["dist", "node_modules"]),
+    walk(join(ROOT, "installer"), [".ts", ".tsx", ".mts"], ["dist", "node_modules", "tmp"]),
     [".ts", ".tsx", ".mts"],
   ),
 ];
