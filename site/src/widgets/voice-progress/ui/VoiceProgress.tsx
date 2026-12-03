@@ -78,7 +78,7 @@ export const VoiceProgress = () => {
         </p>
         <p className={cx(styles.note)} data-testid={`${ROOT}--demo`}>
           {t(
-            "Demo packs cover 1,171–1,399 lines per language. English is recorded first; other languages go in order of votes below.",
+            "English is fully voiced: 68,357 lines. Demo packs for the other 10 languages cover 1,171–1,397 lines; the next full voice-over goes by vote order below.",
           )}
         </p>
       </div>

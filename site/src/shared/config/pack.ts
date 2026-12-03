@@ -7,7 +7,7 @@
  */
 export const PACK = {
   /** Тег GitHub-релиза (= версия пакета из build_pack: YYYY.MM.DD-HHMM). */
-  tag: "v2026.11.19-2237",
+  tag: "v2026.12.03-0732",
   repo: "Domovikx/The-Survival-of-Sarah-Rose-Mods",
 } as const;
 

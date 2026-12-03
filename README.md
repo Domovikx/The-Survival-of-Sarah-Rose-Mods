@@ -1,6 +1,7 @@
 # The Survival of Sarah Rose — AI Voice Pack & Localization (unofficial patch)
 
-Fan-made **localization into 11 languages** and an **AI voice-over** (demo scope) for
+Fan-made **localization into 11 languages** and an **AI voice-over** (full English,
+demo scope for the other 10 languages) for
 **The Survival of Sarah Rose** (Ren'Py, Steam). The patch adds only its own folder to
 the game — no game files are touched or redistributed.
 
@@ -14,9 +15,9 @@ the game — no game files are touched or redistributed.
 ## What you get
 
 - **Text** — 11 languages: `en zh ru es pt de ja fr pl ko it`. Russian — the whole story; the other 10 — the demo scope (intro up to the first choice).
-- **Voice** — AI voice acting (synthetic, cloned voices) for the demo scope — **all 11 languages**, 1 195 lines each (Russian 1 397). 77 distinct voices, emotion matched to the scene.
+- **Voice** — AI voice acting (synthetic, cloned voices): **full English — 68 357 lines, the whole story**; demo scope in the other 10 languages (1 171–1 397 lines each). 77 distinct voices, emotion matched to the scene.
 - **Fonts** — Literata + Noto CJK subsets (SIL OFL), shipped with the core pack so the translated text renders correctly.
-- **Format** — Opus 24 kbps mono — a voice pack is 15–21 MB per language.
+- **Format** — Opus 24 kbps mono — the English pack is ~795 MB (68 356 lines), demo packs are 16–21 MB per language.
 
 Everything lives in `mods/tssr-ai-voice-pack/` plus one service file
 `environment.txt` in the game root (the engine's search-path contract), so other
