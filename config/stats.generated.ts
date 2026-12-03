@@ -8,7 +8,7 @@
 import type { Stats } from "./stats.types.ts";
 
 export const STATS = {
-    "updatedAt": "2026-12-02T14:24:16.170Z",
+    "updatedAt": "2026-12-03T04:30:03.067Z",
     "packTag": "v2026.11.19-2237",
     "langs": [
       "en",
@@ -30,7 +30,7 @@ export const STATS = {
           "total": 0
         },
         "voice": {
-          "done": 66956,
+          "done": 68354,
           "plan": 68357
         }
       },
