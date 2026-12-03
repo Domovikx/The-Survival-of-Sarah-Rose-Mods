@@ -17,7 +17,9 @@
   `tasks/2026-10-23-tl-ru-deprecation.md` под гейтом владельца)
 - `patches/ai-voice-pack/audio/<lang>/` → `mods/tssr-ai-voice-pack/ai_voice/<lang>/` (установка)
 - `catalog/` (в установке: `mods/tssr-ai-voice-pack/catalog/`) — АРТЕФАКТ СБОРКИ
-  (2026-10-22: в репе каталог/ не живёт): `label_arc.json` + `voice_list.json`
+  (2026-10-22: в репе каталог/ не живёт): `label_arc.json` + `voice_list.json` +
+  `progress.json` (цифры «текст/озвучка» для меню мода; 2026-12-03 — раньше файл
+  генерился, но в архив не попадал, и меню не показывало счётчики)
   генерит `tools/generate/scripts/catalog_gen.mts` из POT-инвентаря и
   casts/voices.mts, в архив .7z кладёт build_pack.mts
 - `environment.txt` (корень игры, служебный) → `RENPY_SEARCHPATH = "mods"` —

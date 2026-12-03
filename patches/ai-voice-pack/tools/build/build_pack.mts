@@ -56,7 +56,7 @@ export const MOD_DIR = "mods/tssr-ai-voice-pack";
 // Dev-only в КОРНЕ патча — НЕ в дистрибутив (корень патча = зеркало
 // установки 2026-10-19, поэтому исключения — имена ВЕРХНЕГО уровня):
 // dev-дерево, аудио (уезжает отдельным voice-пакетом), каталог целиком (в архив
-// идут только два runtime-JSON, см. CATALOG_RUNTIME), рефы голосов (casts —
+// идут только runtime-JSON из CATALOG_RUNTIME), рефы голосов (casts —
 // сырьё генерации), исходники переводов (po — рантайм читает их продукт tl/),
 // кэши тестов + defensive-имена диагностик, которые мод пишет в свою папку
 // в установке.
@@ -78,7 +78,7 @@ export const MOD_EXCLUDE: ReadonlySet<string> = new Set([
 // Рантайм-каталог: voice_config.rpy грузит ТОЛЬКО эти два JSON (label -> arc,
 // who -> variant); в архив идут как АРТЕФАКТЫ СБОРКИ — в репе каталог/ не живёт
 // (легаси выпищен 2026-10-22), генерит catalog_gen.mts из POT + casts.
-export const CATALOG_RUNTIME = ["label_arc.json", "voice_list.json"] as const;
+export const CATALOG_RUNTIME = ["label_arc.json", "voice_list.json", "progress.json"] as const;
 export const CATALOG_GEN = join(PATCH, "tools", "generate", "scripts", "catalog_gen.mts");
 
 export const ENVIRONMENT_TXT = `# Ren'Py executes this file at startup and applies the variables below.

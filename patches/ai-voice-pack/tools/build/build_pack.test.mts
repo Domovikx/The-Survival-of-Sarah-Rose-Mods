@@ -119,6 +119,7 @@ function test_main_pack_key_files_in_mod_dir(): void {
     assert.ok(names.has(p + "zzz_update_check.rpy"));
     assert.ok(names.has(p + "catalog/label_arc.json"));
     assert.ok(names.has(p + "catalog/voice_list.json"));
+    assert.ok(names.has(p + "catalog/progress.json"));
     assert.ok([...names].some((n) => n.startsWith(p + "tl/ru/")));
   });
 }
@@ -171,7 +172,7 @@ function test_voice_pack_has_fomod_no_executables(t: TestContext): void {
 
 function test_main_pack_repo_diagnostics_not_shipped(): void {
   /* Dev-only файлы репы (README/MOD.md, tools/, tests/, audio/) в
-   * дистрибутив не идут; каталог шиппится только allowlist'ом (2 JSON). */
+   * дистрибутив не идут; каталог шиппится только allowlist'ом (CATALOG_RUNTIME). */
   withTmp((tmp) => {
     const names = buildMainPack(tmp).names;
     const p = MOD_DIR + "/";
@@ -181,7 +182,7 @@ function test_main_pack_repo_diagnostics_not_shipped(): void {
       if (fn !== "catalog") assert.ok(!tops.has(fn), fn); // каталог шиппится, но только runtime-пара
     }
     const catalog = rels.filter((r) => r.startsWith("catalog/")).toSorted();
-    assert.deepEqual(catalog, ["catalog/label_arc.json", "catalog/voice_list.json"]);
+    assert.deepEqual(catalog, ["catalog/label_arc.json", "catalog/progress.json", "catalog/voice_list.json"]);
   });
 }
 
@@ -204,6 +205,15 @@ function test_pack_catalog_is_build_artifact_with_valid_content(): void {
     assert.equal(arc["prostitutealaric1"], "Other");
     assert.equal(vl["narrator"], "Narrator");
     assert.equal(vl["names"]["Narrator"], "Narrator");
+    // progress.json — цифры «текст/озвучка» для меню мода (баг 2026-12-03:
+    // меню их не показывало, потому что файл не попадал в архив).
+    const pg = JSON.parse(zf.read(MOD_DIR + "/catalog/progress.json").toString("utf-8")) as {
+      total: number;
+      langs: Record<string, { translated: number; voiced: number }>;
+    };
+    assert.ok(pg.total > 0, String(pg.total));
+    assert.ok(Object.keys(pg.langs).length >= 10, String(Object.keys(pg.langs).length));
+    assert.ok(pg.langs.en.translated > 0 && pg.langs.en.voiced > 0);
   });
 }
 
@@ -424,7 +434,7 @@ function test_main_pack_is_mirror_of_patch_tree(): void {
     const p = MOD_DIR + "/";
     const shipped = new Set(names.filter((n) => n.startsWith(p)).map((n) => n.slice(p.length)));
     const tree = new Set(treeFiles(PATCH, MOD_EXCLUDE).map((f) => relative(PATCH, f).split(sep).join("/")));
-    const runtime = new Set(["catalog/label_arc.json", "catalog/voice_list.json"]);
+    const runtime = new Set(["catalog/label_arc.json", "catalog/progress.json", "catalog/voice_list.json"]);
     assert.deepEqual([...shipped].toSorted(), [...new Set([...tree, ...runtime])].toSorted());
   });
 }
