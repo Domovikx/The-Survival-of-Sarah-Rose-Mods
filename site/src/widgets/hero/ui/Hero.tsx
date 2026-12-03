@@ -23,7 +23,7 @@ export const Hero = () => {
           {t("Full text in 10 languages")}
         </span>
         <span className={cx(styles.badge)} data-testid={`${ROOT}--badge-voice`}>
-          {t("Full English voice, demo in 10 languages")}
+          {t("Full English voice (68,357 lines), demo in 10 languages")}
         </span>
         <span className={cx(styles.badge, styles.badgeAge)} data-testid={`${ROOT}--badge-age`}>
           {t("18+ adult content")}

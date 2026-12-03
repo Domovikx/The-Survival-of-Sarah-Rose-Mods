@@ -1,11 +1,9 @@
 import { useTranslation } from "react-i18next";
 
+import { LINKS } from "@/shared/config";
 import { cx, Section } from "@/shared/ui";
 
 import { styles } from "./Support.styles";
-
-const BOOSTY = "https://boosty.to/domovikx";
-const KOFI = "https://ko-fi.com/domovikx";
 
 /**
  * Донат — отдельный блок ПОСЛЕ скачивания (решение 2026-11-15 по данным
@@ -25,15 +23,12 @@ export const Donate = () => {
     <Section id="donate" title={t("Donation")} testId={ROOT}>
       <div className={cx(styles.panel)} data-testid={`${ROOT}--panel`}>
         <p className={cx(styles.lead)}>
-          {t("A donation on Boosty or Ko-fi — it pays for the AI and the hours behind the voice")}
+          {t("A donation on Boosty pays for the AI and the hours behind the voice")}
         </p>
 
         <div className={cx(styles.row)}>
-          <a className={cx(styles.btn)} href={BOOSTY} data-testid={`${ROOT}--boosty`} rel="noopener">
+          <a className={cx(styles.btn)} href={LINKS.boosty} data-testid={`${ROOT}--boosty`} rel="noopener">
             {"Boosty"}
-          </a>
-          <a className={cx(styles.btn)} href={KOFI} data-testid={`${ROOT}--kofi`} rel="noopener">
-            {"Ko-fi"}
           </a>
         </div>
 

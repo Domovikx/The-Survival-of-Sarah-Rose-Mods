@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 
-import { FEATURES } from "@/shared/config";
 import { cx, Section } from "@/shared/ui";
 
 import { styles } from "./Install.styles";
@@ -27,7 +26,7 @@ export const Install = () => {
           </li>
           <li className={cx(styles.item)} data-testid={`${ROOT}--step-2`}>
             {t(
-              "Unpack main.7z into the game folder (where TheSurvivalofSarahRose.exe is): you get mods/tssr-ai-voice-pack and environment.txt. Voice packs — the same way.",
+              "Unpack the main archive (TSSR-AI-Voice-Pack-main.7z) with 7-Zip into the game folder (where TheSurvivalofSarahRose.exe is): you get mods/tssr-ai-voice-pack and environment.txt. Voice packs — the same way.",
             )}
           </li>
           <li className={cx(styles.item)} data-testid={`${ROOT}--step-3`}>
@@ -76,11 +75,6 @@ export const Install = () => {
           <a className={cx(styles.cta)} href="#download" data-testid={`${ROOT}--cta`}>
             {t("Open downloads")}
           </a>
-          {FEATURES.vortex ? (
-            <p className={cx(styles.hint)} data-testid={`${ROOT}--vortex-hint`}>
-              {t("Using Vortex? Install the game extension once, then use “Install from file”.")}
-            </p>
-          ) : null}
         </div>
         <p className={cx(styles.note)} data-testid={`${ROOT}--note`}>
           {t("Requires the game bought on Steam. Unofficial fan patch, not affiliated with the developers.")}

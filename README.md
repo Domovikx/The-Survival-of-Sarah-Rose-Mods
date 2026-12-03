@@ -5,19 +5,20 @@ demo scope for the other 10 languages) for
 **The Survival of Sarah Rose** (Ren'Py, Steam). The patch adds only its own folder to
 the game — no game files are touched or redistributed.
 
-|                            |                                                               |
-| -------------------------- | ------------------------------------------------------------- |
-| **Landing (presentation)** | <https://domovikx.github.io/The-Survival-of-Sarah-Rose-Mods/> |
-| **Downloads (only here)**  | <https://www.nexusmods.com/mods/1?game_id=11043>              |
-| **Vortex game extension**  | <https://www.nexusmods.com/site/mods/2600>                    |
-| **License**                | [CC BY-NC 4.0](LICENSE) — non-commercial, attribution, 18+    |
+|                            |                                                                               |
+| -------------------------- | ----------------------------------------------------------------------------- |
+| **Landing (presentation)** | <https://domovikx.github.io/The-Survival-of-Sarah-Rose-Mods/>                 |
+| **Downloads (only here)**  | <https://github.com/Domovikx/The-Survival-of-Sarah-Rose-Mods/releases/latest> |
+| **Steam guide**            | <https://steamcommunity.com/sharedfiles/filedetails/?id=3733106761>           |
+| **Support**                | [Boosty](https://boosty.to/domovikx) (Patreon coming soon)                    |
+| **License**                | [CC BY-NC 4.0](LICENSE) — non-commercial, attribution, 18+                    |
 
 ## What you get
 
-- **Text** — 11 languages: `en zh ru es pt de ja fr pl ko it`. Russian — the whole story; the other 10 — the demo scope (intro up to the first choice).
+- **Text** — 10 languages fully translated: `ru zh es pt de ja fr pl ko it` (69,120 lines each, the whole story). English is the original.
 - **Voice** — AI voice acting (synthetic, cloned voices): **full English — 68 357 lines, the whole story**; demo scope in the other 10 languages (1 171–1 397 lines each). 77 distinct voices, emotion matched to the scene.
 - **Fonts** — Literata + Noto CJK subsets (SIL OFL), shipped with the core pack so the translated text renders correctly.
-- **Format** — Opus 24 kbps mono — the English pack is ~795 MB (68 356 lines), demo packs are 16–21 MB per language.
+- **Format** — Opus 24 kbps mono — the English pack is ~795 MB, demo packs are 15.6–21.3 MB per language.
 
 Everything lives in `mods/tssr-ai-voice-pack/` plus one service file
 `environment.txt` in the game root (the engine's search-path contract), so other
@@ -25,9 +26,17 @@ mods keep working. Uninstall = delete that folder and the file.
 
 ## Install
 
-Downloads are on **Nexus Mods** — pick `main` (required) and any voice packs.
+Downloads are on **GitHub Releases** — start with `main` (required), then add the
+voice pack for your language. The one-click manager does both for you.
 
-### Manual (no mod manager)
+### Manager (recommended)
+
+1. Download `Sarah-Rose-Mod-Manager-<version>.exe` from the latest release and run
+   it (Windows SmartScreen: **More info → Run anyway** — the binary is unsigned).
+2. Pick your languages and press **Install**: the manager downloads `main` and the
+   voice packs, and shows a **Play** button when done.
+
+### Manual (no manager)
 
 1. Unpack `TSSR-AI-Voice-Pack-main.7z` into the game folder (the one with
    `TheSurvivalofSarahRose.exe`). You should get `mods/tssr-ai-voice-pack/` and
@@ -35,13 +44,6 @@ Downloads are on **Nexus Mods** — pick `main` (required) and any voice packs.
 2. Unpack the voice packs the same way (each adds `ai_voice/<lang>/`).
 3. Launch the game → main menu → **Sarah Rose — AI voice & localization** → choose
    the language, toggle the voice.
-
-### Vortex
-
-1. Install the game extension once — [Modding Tools → Vortex Extensions](https://www.nexusmods.com/site/mods/2600)
-   (Vortex picks it up automatically; it is not in the game catalogue).
-2. Vortex → Mods → **Install from file** → `main` first, then the voice packs.
-   The archives ship a FOMOD installer, so files land in the right place.
 
 Close the game before installing — it locks mod files.
 
@@ -68,8 +70,8 @@ Full text, the 18+ notice and disclaimers (English + Русский) — in [`LI
 
 ## For developers
 
-This repository is the source of truth for the patch (the site is a landing, the
-downloads live on Nexus).
+This repository is the source of truth for the patch; the landing is the hub and
+releases are the download channel.
 
 - **patches/ai-voice-pack/** — The patch itself (mirror of the installed folder): mod menu, fonts, translations.
 - **patches/ai-voice-pack/po/** — Translation sources: `template.pot` (extracted from the game) + one `.po` per language.
@@ -78,8 +80,8 @@ downloads live on Nexus).
 - **patches/ai-voice-pack/tools/** — Pipeline: extract → generate → build → deploy (TypeScript).
 - **patches/ai-voice-pack/vortex-extension/** — Vortex game extension sources (game detection, FOMOD deployment).
 - **site/** — Landing (Vite + React), deployed to GitHub Pages.
-- **.opencode/skills/** — Project tooling: translation, CDP browser automation, Nexus publishing.
-- **docs/** — Vortex/Nexus model, distribution ledger, decisions.
+- **.opencode/skills/** — Project tooling: translation, CDP browser automation, release packaging.
+- **docs/** — Distribution ledger, naming rules, decisions.
 
 Pipeline in short: text is extracted from the game into `template.pot`, translated
 into `po/<lang>.po`, voiced per line (uid = md5 of the English line) by VoxCPM2, then
@@ -101,22 +103,24 @@ Contributor/maintainer notes: [`AGENTS.md`](AGENTS.md).
 
 # Русская версия (кратко)
 
-Фанатский патч: **перевод на 11 языков** и **AI-озвучка** (демо-скоуп — вступление
-до первого выбора) для **The Survival of Sarah Rose**.
+Фанатский патч: **перевод на 10 языков** и **полная AI-озвучка на английском**
+для **The Survival of Sarah Rose**. Остальные 10 языков озвучены демо-паками.
 
-|                           |                                                               |
-| ------------------------- | ------------------------------------------------------------- |
-| Лендинг                   | <https://domovikx.github.io/The-Survival-of-Sarah-Rose-Mods/> |
-| Скачать                   | <https://www.nexusmods.com/mods/1?game_id=11043>              |
-| **Расширение для Vortex** | <https://www.nexusmods.com/site/mods/2600>                    |
+|           |                                                                               |
+| --------- | ----------------------------------------------------------------------------- |
+| Лендинг   | <https://domovikx.github.io/The-Survival-of-Sarah-Rose-Mods/>                 |
+| Скачать   | <https://github.com/Domovikx/The-Survival-of-Sarah-Rose-Mods/releases/latest> |
+| Гайд      | <https://steamcommunity.com/sharedfiles/filedetails/?id=3733106761>           |
+| Поддержка | [Boosty](https://boosty.to/domovikx) (Patreon скоро)                          |
 
-- **Текст:** русский — полностью; остальные 10 языков — демо-скоуп.
-- **Озвучка:** все 11 языков, по 1 195 реплик (в русском — 1 397), 77 голосов,
-  эмоция под сцену, Opus 24 кбит/с (15–21 МБ на язык).
-- **Установка:** скачать на Nexus → распаковать `main.7z` в папку игры (где
-  `TheSurvivalofSarahRose.exe`) → так же распаковать голосовые пакеты → в игре
-  открыть меню мода (бейдж справа сверху) и выбрать язык. Через Vortex: один раз
-  поставить расширение игры, затем «Install from file».
+- **Текст:** все 10 языков — полностью, по 69 120 строк (английский — оригинал).
+- **Озвучка:** английский — полностью, 68 357 реплик; остальные 10 языков — демо,
+  1 171–1 397 реплик. 77 голосов, эмоция под сцену, Opus 24 кбит/с.
+- **Установка:** скачать менеджер (`Sarah-Rose-Mod-Manager-*.exe`) из последнего
+  релиза и нажать «Install» — он поставит ядро и выбранные языки. Вручную:
+  распаковать `TSSR-AI-Voice-Pack-main.7z` (7-Zip) в папку игры (где
+  `TheSurvivalofSarahRose.exe`), затем нужные голосовые пакеты; в игре открыть
+  меню мода (бейдж справа сверху) и выбрать язык.
 - **Нужна купленная игра.** Патч добавляет только `mods/tssr-ai-voice-pack/` и
   `environment.txt`; удаление = удалить их. Сделайте резервную копию сохранений.
 - **18+**, неофициальная работа, «как есть», бесплатно (CC BY-NC 4.0).

@@ -114,7 +114,7 @@ function fomodInfo(name: string, description: string): string {
   <Author>DomovikXus</Author>
   <Version MachineVersion="${PACK_VERSION}">${PACK_VERSION}</Version>
   <Description>${description}</Description>
-  <Website>https://www.nexusmods.com/mods/1?game_id=11043</Website>
+  <Website>https://domovikx.github.io/The-Survival-of-Sarah-Rose-Mods/</Website>
 </fomod>
 `;
 }
@@ -157,21 +157,22 @@ WHAT IS IN THE DOWNLOADS
       changes. No audio.
 
   TSSR-AI-Voice-Pack-voice-<lang>.7z
-      OPTIONAL. Voice acting for ONE language: ru, en, de, es, fr, it,
-      ja, ko, pl, pt, zh. Download any number of them.
+      OPTIONAL. Voice acting for ONE language: en, ru, de, es, fr, it,
+      ja, ko, pl, pt, zh. The English pack is the COMPLETE voice-over
+      (68,357 lines); the other 10 are demo packs (1,171-1,397 lines).
 
 The packs are kept separate on purpose: all voice packs together would be
 over a gigabyte. Install the core first, then any voices.
 
-INSTALL WITH VORTEX (recommended)
+EASIEST: THE ONE-CLICK MANAGER
 
-  1. Download the core and the voice packs you want.
-  2. If this game is not in Vortex's list yet, install the game extension
-     once: https://www.nexusmods.com/games/site/mods/2600 (it finds the game
-     automatically through Steam).
-  3. In Vortex: Mods -> Install from file, pick the .7z archive.
-  4. Install the core first, then the voice packs.
-  5. Enable the mods and start the game.
+  Download "Sarah Rose Mod Manager" from the same release page and run it:
+  it asks which languages you want, downloads the core and the voice packs,
+  installs them and shows a Play button. Windows SmartScreen may warn about
+  an unknown publisher: More info -> Run anyway.
+
+  Everything else - install, screenshots, FAQ - is on the landing page:
+  https://domovikx.github.io/The-Survival-of-Sarah-Rose-Mods/
 
 INSTALL MANUALLY (no mod manager)
 
@@ -205,7 +206,7 @@ touched.
 
 REQUIRES
 The Survival of Sarah Rose (official game).
-Pack version: see fomod/info.xml (date-based, e.g. 2026.11.13-1930).
+Pack version: see fomod/info.xml (date-based).
 `;
 /** sys.exit(...) в питоне: сообщение в stderr + exit 1 (ловится тестами). */
 export class BuildAbort extends Error {}

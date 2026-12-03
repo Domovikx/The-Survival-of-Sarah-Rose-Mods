@@ -129,10 +129,10 @@ export const Downloads = () => {
                 rel="noopener"
                 {...linkState("main")}
               >
-                {isPending("main") ? t("Downloading…") : t("Download core (main.7z)")}
+                {isPending("main") ? t("Downloading…") : t("Download core (.7z)")}
               </a>
               <span className={cx(styles.meta)}>
-                {[t("required — all translations, fonts, mod menu"), sizeText("TSSR-AI-Voice-Pack-main.7z")]
+                {[t("required — text in 10 languages, fonts, mod menu"), sizeText("TSSR-AI-Voice-Pack-main.7z")]
                   .filter(Boolean)
                   .join(" · ")}
               </span>
@@ -141,7 +141,9 @@ export const Downloads = () => {
         </div>
 
         <div className={cx(styles.shared)}>
-          <p className={cx(styles.chipsLabel)}>{t("Voice packs — one per language (optional):")}</p>
+          <p className={cx(styles.chipsLabel)}>{t(
+              "Voice packs — one per language (optional). EN is the complete voice-over (68,357 lines); the other 10 packs are demo (1,171–1,397 lines):",
+            )}</p>
           <div className={cx(styles.chips)}>
             {LANGS.map((code) => (
               <a
@@ -159,7 +161,7 @@ export const Downloads = () => {
           </div>
           <p className={cx(styles.optionText)}>
             {t(
-              "Unpack main.7z into the game folder (next to TheSurvivalofSarahRose.exe), then the voice packs you want. The badge in the top-right corner opens the mod menu.",
+              "Unpack the main archive (TSSR-AI-Voice-Pack-main.7z) with 7-Zip into the game folder (next to TheSurvivalofSarahRose.exe), then the voice packs you want. The badge in the top-right corner opens the mod menu.",
             )}
           </p>
         </div>
