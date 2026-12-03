@@ -42,6 +42,26 @@ export const Faq = () => {
             </a>
           </p>
         </div>
+        <div className={cx(styles.qa)} data-testid={`${ROOT}--item-5`}>
+          <h3 className={cx(styles.q)} data-testid={`${ROOT}--q-5`}>
+            {t("How do I update or remove the mod?")}
+          </h3>
+          <p className={cx(styles.a)} data-testid={`${ROOT}--a-5`}>
+            {t(
+              "Open the mod manager: Apply changes updates the patch, Uninstall mod removes it completely. Manual install: delete mods/tssr-ai-voice-pack (and environment.txt if no other mods are installed).",
+            )}
+          </p>
+        </div>
+        <div className={cx(styles.qa)} data-testid={`${ROOT}--item-6`}>
+          <h3 className={cx(styles.q)} data-testid={`${ROOT}--q-6`}>
+            {t("Windows warned about the .exe — is it safe?")}
+          </h3>
+          <p className={cx(styles.a)} data-testid={`${ROOT}--a-6`}>
+            {t(
+              "The manager is unsigned, so SmartScreen shows More info → Run anyway. The source code is public; the installer only downloads the archives of this release and unpacks them into the game folder.",
+            )}
+          </p>
+        </div>
         <div className={cx(styles.qa)} data-testid={`${ROOT}--item-4`}>
           <h3 className={cx(styles.q)} data-testid={`${ROOT}--q-4`}>
             {t("How to help?")}

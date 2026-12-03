@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState, type MouseEvent } from "react";
 import { useTranslation } from "react-i18next";
 
-import { FEATURES, INSTALLER_ASSET, installerSource, LANGS, packAsset } from "@/shared/config";
+import { FEATURES, INSTALLER_ASSET, installerSource, LANGS, packAsset, RELEASES_URL } from "@/shared/config";
 import { fetchAssetSizes, fetchLocalSize, formatSize, type AssetSizes } from "@/shared/lib";
 import { cx, Section } from "@/shared/ui";
 
@@ -84,8 +84,11 @@ export const Downloads = () => {
       <div className={cx(styles.panel)} data-testid={`${ROOT}--panel`}>
         <p className={cx(styles.lead)}>
           {t(
-            "The patch is free. All files come straight from the GitHub Releases of the project — no account needed. If a download does not start, open the release page.",
-          )}
+            "The patch is free. All files come straight from the project's GitHub Releases — no account needed. If a download does not start, open the release page on GitHub.",
+          )}{" "}
+          <a href={RELEASES_URL} data-testid={`${ROOT}--release-link`} rel="noopener">
+            {"GitHub Releases"}
+          </a>
         </p>
 
         <div className={cx(styles.options)}>

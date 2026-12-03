@@ -18,7 +18,7 @@ export const VoiceDemand = () => {
   const { t } = useTranslation();
 
   return (
-    <Section id="voice-demand" title={t("Want a full voice-over?")} testId={ROOT}>
+    <Section id="voice-demand" title={t("Want your language fully voiced?")} testId={ROOT}>
       <div className={cx(styles.panel)} data-testid={`${ROOT}--panel`}>
         <p className={cx(styles.lead)} data-testid={`${ROOT}--lead`}>
           {t(

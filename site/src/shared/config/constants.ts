@@ -14,5 +14,6 @@ export const LINKS = {
   /** Гайд в Steam: лайки и комментарии — основной канал спроса на озвучку. */
   steamGuide: "https://steamcommunity.com/sharedfiles/filedetails/?id=3733106761",
   boosty: "https://boosty.to/domovikx",
+  patreon: "https://www.patreon.com/c/domovikx",
   license: "https://creativecommons.org/licenses/by-nc/4.0/",
 } as const;

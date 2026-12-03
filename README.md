@@ -5,13 +5,13 @@ demo scope for the other 10 languages) for
 **The Survival of Sarah Rose** (Ren'Py, Steam). The patch adds only its own folder to
 the game — no game files are touched or redistributed.
 
-|                            |                                                                               |
-| -------------------------- | ----------------------------------------------------------------------------- |
-| **Landing (presentation)** | <https://domovikx.github.io/The-Survival-of-Sarah-Rose-Mods/>                 |
-| **Downloads (only here)**  | <https://github.com/Domovikx/The-Survival-of-Sarah-Rose-Mods/releases/latest> |
-| **Steam guide**            | <https://steamcommunity.com/sharedfiles/filedetails/?id=3733106761>           |
-| **Support**                | [Boosty](https://boosty.to/domovikx) (Patreon coming soon)                    |
-| **License**                | [CC BY-NC 4.0](LICENSE) — non-commercial, attribution, 18+                    |
+|                            |                                                                                      |
+| -------------------------- | ------------------------------------------------------------------------------------ |
+| **Landing (presentation)** | <https://domovikx.github.io/The-Survival-of-Sarah-Rose-Mods/>                        |
+| **Downloads (only here)**  | <https://github.com/Domovikx/The-Survival-of-Sarah-Rose-Mods/releases/latest>        |
+| **Steam guide**            | <https://steamcommunity.com/sharedfiles/filedetails/?id=3733106761>                  |
+| **Support**                | [Boosty](https://boosty.to/domovikx) · [Patreon](https://www.patreon.com/c/domovikx) |
+| **License**                | [CC BY-NC 4.0](LICENSE) — non-commercial, attribution, 18+                           |
 
 ## What you get
 
@@ -106,12 +106,12 @@ Contributor/maintainer notes: [`AGENTS.md`](AGENTS.md).
 Фанатский патч: **перевод на 10 языков** и **полная AI-озвучка на английском**
 для **The Survival of Sarah Rose**. Остальные 10 языков озвучены демо-паками.
 
-|           |                                                                               |
-| --------- | ----------------------------------------------------------------------------- |
-| Лендинг   | <https://domovikx.github.io/The-Survival-of-Sarah-Rose-Mods/>                 |
-| Скачать   | <https://github.com/Domovikx/The-Survival-of-Sarah-Rose-Mods/releases/latest> |
-| Гайд      | <https://steamcommunity.com/sharedfiles/filedetails/?id=3733106761>           |
-| Поддержка | [Boosty](https://boosty.to/domovikx) (Patreon скоро)                          |
+|           |                                                                                      |
+| --------- | ------------------------------------------------------------------------------------ |
+| Лендинг   | <https://domovikx.github.io/The-Survival-of-Sarah-Rose-Mods/>                        |
+| Скачать   | <https://github.com/Domovikx/The-Survival-of-Sarah-Rose-Mods/releases/latest>        |
+| Гайд      | <https://steamcommunity.com/sharedfiles/filedetails/?id=3733106761>                  |
+| Поддержка | [Boosty](https://boosty.to/domovikx) · [Patreon](https://www.patreon.com/c/domovikx) |
 
 - **Текст:** все 10 языков — полностью, по 69 120 строк (английский — оригинал).
 - **Озвучка:** английский — полностью, 68 357 реплик; остальные 10 языков — демо,

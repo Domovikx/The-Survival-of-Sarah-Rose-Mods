@@ -3,4 +3,16 @@ export { Container } from "./Container";
 export { Section } from "./Section";
 export { Segmented } from "./Segmented";
 export type { SegmentedOption } from "./Segmented";
-export { GlobeIcon, MicIcon, MoonIcon, PauseIcon, PlayIcon, SteamIcon, SunIcon, UsersIcon } from "./icons";
+export {
+  BoostyIcon,
+  GitHubIcon,
+  GlobeIcon,
+  MicIcon,
+  MoonIcon,
+  PauseIcon,
+  PatreonIcon,
+  PlayIcon,
+  SteamIcon,
+  SunIcon,
+  UsersIcon,
+} from "./icons";

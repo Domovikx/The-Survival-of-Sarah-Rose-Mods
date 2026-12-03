@@ -16,7 +16,7 @@ export const Header = () => {
     <header className={cx(styles.header)} data-testid={ROOT}>
       <Container>
         <div className={cx(styles.inner)} data-testid={`${ROOT}--inner`}>
-          <a className={cx(styles.brand)} href="/" data-testid={`${ROOT}--brand`}>
+          <a className={cx(styles.brand)} href={import.meta.env.BASE_URL} data-testid={`${ROOT}--brand`}>
             {t("Sarah Rose · AI voice pack")}
           </a>
           <a className={cx(styles.steamLink)} href={LINKS.steam} data-testid={`${ROOT}--steam-link`}>

@@ -21,7 +21,7 @@ export const Install = () => {
         <ol className={cx(styles.list)} data-testid={`${ROOT}--steps`}>
           <li className={cx(styles.item)} data-testid={`${ROOT}--step-1`}>
             {t(
-              "Download the patch from GitHub Releases — start with main (required), then add the voice packs you want.",
+              "Download and run the mod manager (recommended): it finds the game, installs the core and only the voice packs you select, and removes everything cleanly later.",
             )}
           </li>
           <li className={cx(styles.item)} data-testid={`${ROOT}--step-2`}>

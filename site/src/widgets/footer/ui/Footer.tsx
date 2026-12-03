@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
 
 import { LINKS } from "@/shared/config";
-import { Container, cx } from "@/shared/ui";
+import { BoostyIcon, Container, cx, GitHubIcon, PatreonIcon, SteamIcon } from "@/shared/ui";
 
 import { styles } from "./Footer.styles";
 
@@ -25,17 +25,51 @@ export const Footer = () => {
             </a>
           </li>
           <li>
-            <a href={LINKS.boosty} data-testid={`${ROOT}--link-boosty`} rel="noopener">
+            <a
+              className={cx(styles.link)}
+              href={LINKS.boosty}
+              data-testid={`${ROOT}--link-boosty`}
+              rel="noopener"
+            >
+              <BoostyIcon size={15} />
               {"Boosty"}
             </a>
           </li>
           <li>
-            <a href={LINKS.github} data-testid={`${ROOT}--link-github`} rel="noopener">
+            <a
+              className={cx(styles.link)}
+              href={LINKS.patreon}
+              data-testid={`${ROOT}--link-patreon`}
+              rel="noopener"
+            >
+              <PatreonIcon size={15} />
+              {"Patreon"}
+            </a>
+          </li>
+          <li>
+            <a
+              className={cx(styles.link)}
+              href={LINKS.github}
+              data-testid={`${ROOT}--link-github`}
+              rel="noopener"
+            >
+              <GitHubIcon size={15} />
               {"GitHub"}
             </a>
           </li>
           <li>
-            <a href={LINKS.steam} data-testid={`${ROOT}--link-steam`}>
+            <a
+              className={cx(styles.link)}
+              href={LINKS.steamGuide}
+              data-testid={`${ROOT}--link-guide`}
+              rel="noopener"
+            >
+              <SteamIcon size={15} />
+              {t("Steam guide")}
+            </a>
+          </li>
+          <li>
+            <a className={cx(styles.link)} href={LINKS.steam} data-testid={`${ROOT}--link-steam`}>
               {"Steam"}
             </a>
           </li>

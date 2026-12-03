@@ -8,6 +8,14 @@ export const styles = stylex.create({
     color: "var(--muted)",
     fontSize: 14,
   },
+  link: {
+    display: "inline-flex",
+    alignItems: "center",
+    gap: 6,
+    color: "inherit",
+    textDecoration: "none",
+    ":hover": { color: "var(--text)" },
+  },
   links: {
     display: "flex",
     flexWrap: "wrap",
