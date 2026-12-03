@@ -25,6 +25,11 @@ export const Footer = () => {
             </a>
           </li>
           <li>
+            <a href={LINKS.boosty} data-testid={`${ROOT}--link-boosty`} rel="noopener">
+              {"Boosty"}
+            </a>
+          </li>
+          <li>
             <a href={LINKS.github} data-testid={`${ROOT}--link-github`} rel="noopener">
               {"GitHub"}
             </a>
