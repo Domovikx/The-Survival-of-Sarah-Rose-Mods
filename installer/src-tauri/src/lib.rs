@@ -303,7 +303,7 @@ async fn extract(archive: String, dest: String) -> Result<u32, String> {
 /// Скачать и распаковать ядро + английскую озвучку (как «Применить» в UI).
 /// Вынесено, чтобы selftest мог прогнать один и тот же путь дважды.
 fn selftest_install(root_s: &str, out_dir: &std::path::Path) -> Result<(), String> {
-    const TAG: &str = "v2026.11.19-2237";
+    const TAG: &str = "v2026.12.03-0732";
     const BASE: &str =
         "https://github.com/Domovikx/The-Survival-of-Sarah-Rose-Mods/releases/download";
     for asset in [
@@ -327,7 +327,7 @@ fn selftest_install(root_s: &str, out_dir: &std::path::Path) -> Result<(), Strin
 /// Проверка пайплайна без окна (E2E прототипа): находит игру, ставит core и
 /// один язык в тестовую папку, проверяет инвентарь, удаляет язык и мод.
 pub fn selftest(out: &str) -> i32 {
-    const TAG: &str = "v2026.11.19-2237";
+    const TAG: &str = "v2026.12.03-0732";
     const BASE: &str =
         "https://github.com/Domovikx/The-Survival-of-Sarah-Rose-Mods/releases/download";
     let out_dir = PathBuf::from(out);
