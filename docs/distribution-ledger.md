@@ -207,3 +207,32 @@
 
 **Версия Nexus не менялась** (файлы 1.0.2 от 2026-11-13); обновление страницы
 мода до новой сборки — после апрува.
+
+## GitHub Release v2026.12.03-0732 — 13 ассетов (2026-12-03)
+
+Релиз опубликован: `https://github.com/Domovikx/The-Survival-of-Sarah-Rose-Mods/releases/tag/v2026.12.03-0732`
+Главное: **полная озвучка EN** (68 357 строк, 68 354 файла) + фикс каталога
+(`progress.json` теперь в архиве — меню показывает счётчики). Сайт задеплоен
+(gh-pages), ветка `release` обновлена до `main` (`2f238cdbf`).
+
+| Ассет                                       | Байт        | sha256 (16)      |
+| ------------------------------------------- | ----------- | ---------------- |
+| TSSR-AI-Voice-Pack-main.7z                  | 18 853 334  | cf0133375798a03d |
+| TSSR-AI-Voice-Pack-voice-en.7z              | 833 057 354 | f9ed0c0b9b245764 |
+| TSSR-AI-Voice-Pack-voice-ru.7z              | 21 334 132  | e37771005bf231f7 |
+| TSSR-AI-Voice-Pack-voice-de.7z              | 18 535 144  | ff4ddbcab75d41a7 |
+| TSSR-AI-Voice-Pack-voice-es.7z              | 17 275 968  | fac8077812aa498b |
+| TSSR-AI-Voice-Pack-voice-fr.7z              | 16 393 506  | d0f9836fb9f775ad |
+| TSSR-AI-Voice-Pack-voice-it.7z              | 18 345 121  | 0a480ea4d7598bb8 |
+| TSSR-AI-Voice-Pack-voice-ja.7z              | 22 287 203  | 23835b13bd3f9664 |
+| TSSR-AI-Voice-Pack-voice-ko.7z              | 18 980 414  | 2291d28d49feca36 |
+| TSSR-AI-Voice-Pack-voice-pl.7z              | 18 008 746  | 6801f5599714cbcb |
+| TSSR-AI-Voice-Pack-voice-pt.7z              | 18 714 909  | d251fd7319aaad47 |
+| TSSR-AI-Voice-Pack-voice-zh.7z              | 17 683 632  | e2258937e239f21c |
+| Sarah-Rose-Mod-Manager-v2026.12.03-0732.exe | 5 474 816   | 3ccd39c210f5de55 |
+
+Приёмка в игре (2026-12-03, чистая установка из архивов): main → `environment.txt`
+
+- `mods/tssr-ai-voice-pack/` (catalog с `progress.json`, tl 10 языков, шрифты),
+  voice-en → 68 354 opus; игра стартует без исключений (`log.txt` = 0),
+  `voice_debug.log`: `catalog_loadable=True`, `voices=True`, label_arc=247.
