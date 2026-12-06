@@ -9,7 +9,7 @@ the game — no game files are touched or redistributed.
 | -------------------------- | ------------------------------------------------------------------------------------ |
 | **Landing (presentation)** | <https://domovikx.github.io/The-Survival-of-Sarah-Rose-Mods/>                        |
 | **Downloads (only here)**  | <https://github.com/Domovikx/The-Survival-of-Sarah-Rose-Mods/releases/latest>        |
-| **Steam guide**            | <https://steamcommunity.com/sharedfiles/filedetails/?id=3733106761>                  |
+| **Steam guide**            | <https://steamcommunity.com/sharedfiles/filedetails/?id=3851658969>                  |
 | **Support**                | [Boosty](https://boosty.to/domovikx) · [Patreon](https://www.patreon.com/c/domovikx) |
 | **License**                | [CC BY-NC 4.0](LICENSE) — non-commercial, attribution, 18+                           |
 
@@ -110,7 +110,7 @@ Contributor/maintainer notes: [`AGENTS.md`](AGENTS.md).
 | --------- | ------------------------------------------------------------------------------------ |
 | Лендинг   | <https://domovikx.github.io/The-Survival-of-Sarah-Rose-Mods/>                        |
 | Скачать   | <https://github.com/Domovikx/The-Survival-of-Sarah-Rose-Mods/releases/latest>        |
-| Гайд      | <https://steamcommunity.com/sharedfiles/filedetails/?id=3733106761>                  |
+| Гайд      | <https://steamcommunity.com/sharedfiles/filedetails/?id=3851658969>                  |
 | Поддержка | [Boosty](https://boosty.to/domovikx) · [Patreon](https://www.patreon.com/c/domovikx) |
 
 - **Текст:** все 10 языков — полностью, по 69 120 строк (английский — оригинал).

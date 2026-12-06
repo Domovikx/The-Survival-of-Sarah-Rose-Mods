@@ -17,9 +17,10 @@ export const styles = stylex.create({
     paddingTop: 10,
     paddingBottom: 10,
   },
+  // Бренд — НЕ ссылка: вести ему некуда, а `href="/"` на GitHub Pages давал 404
+  // (решение владельца 2026-12-06: «удали ту ссылку, она ни на что не ведёт»).
   brand: {
     fontWeight: 700,
-    textDecoration: "none",
     color: "var(--text)",
     marginRight: "auto",
   },

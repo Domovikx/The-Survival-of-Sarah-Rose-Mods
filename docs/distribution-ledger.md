@@ -241,5 +241,5 @@ sha256 отличаются от первой загрузки в 08:5x.
 `voice_debug.log`: `catalog_loadable=True`, `voices=True`, label_arc=247.
 
 Каналы 2026-12-03: лендинг — хаб, GitHub Releases — скачивание, руководство
-Steam — вход (`sharedfiles/filedetails/?id=3733106761`, обновлено), Boosty —
+Steam — вход (`sharedfiles/filedetails/?id=3851658969`, обновлено), Boosty —
 поддержка. Nexus и Ko-fi депрекейтнуты, ссылок на них в бандле нет.

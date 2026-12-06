@@ -1,6 +1,6 @@
 import { useTranslation } from "react-i18next";
 
-import { LINKS } from "@/shared/config";
+import { FEATURES, LINKS } from "@/shared/config";
 import { cx, Section } from "@/shared/ui";
 
 import { styles } from "./Support.styles";
@@ -40,8 +40,13 @@ export const Support = () => {
           >
             {t("Star on GitHub")}
           </a>
-          <a className={cx(styles.btn)} href={LINKS.steamGuide} data-testid={`${ROOT}--steam`} rel="noopener">
-            {t("Steam guide")}
+          <a
+            className={cx(styles.btn)}
+            href={FEATURES.steamGuide ? LINKS.steamGuide : LINKS.steamThread}
+            data-testid={`${ROOT}--steam`}
+            rel="noopener"
+          >
+            {t(FEATURES.steamGuide ? "Steam guide" : "Steam discussions")}
           </a>
         </div>
       </div>

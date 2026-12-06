@@ -34,7 +34,7 @@ export const LINKS = {
   github: `https://github.com/${REPO}`,
   issues: `https://github.com/${REPO}/issues`,
   /** Steam-гайд: лайки/комментарии — основной канал спроса на озвучку. */
-  steamGuide: "https://steamcommunity.com/sharedfiles/filedetails/?id=3733106761",
+  steamGuide: "https://steamcommunity.com/sharedfiles/filedetails/?id=3851658969",
   /** Страница игры в Steam — «официальная версия» в шапке. */
   steamStore: `https://store.steampowered.com/app/${STEAM_APP_ID}/`,
   /** Запуск игры из финального состояния («всё установлено — можно играть»). */

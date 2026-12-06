@@ -12,7 +12,9 @@ export const LINKS = {
   issues: "https://github.com/Domovikx/The-Survival-of-Sarah-Rose-Mods/issues",
   steam: "https://store.steampowered.com/app/2166470/The_Survival_of_Sarah_Rose/",
   /** Гайд в Steam: лайки и комментарии — основной канал спроса на озвучку. */
-  steamGuide: "https://steamcommunity.com/sharedfiles/filedetails/?id=3733106761",
+  steamGuide: "https://steamcommunity.com/sharedfiles/filedetails/?id=3851658969",
+  /** Обсуждение в хабе игры — работает, пока гайд скрыт модерацией. */
+  steamThread: "https://steamcommunity.com/app/2166470/discussions/0/567052848807058683/",
   boosty: "https://boosty.to/domovikx",
   patreon: "https://www.patreon.com/c/domovikx",
   license: "https://creativecommons.org/licenses/by-nc/4.0/",
