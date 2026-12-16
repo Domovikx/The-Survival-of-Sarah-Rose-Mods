@@ -20,7 +20,7 @@ export type VoiceProgressData = {
 };
 
 export const VOICE_PROGRESS: VoiceProgressData = {
-  "updatedAt": "2026-12-03T04:32:21.798Z",
+  "updatedAt": "2026-12-14T06:18:12.035Z",
   "en": {
     "done": 68354,
     "plan": 68357,

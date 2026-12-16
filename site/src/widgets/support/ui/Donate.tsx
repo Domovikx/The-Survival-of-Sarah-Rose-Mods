@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
 
 import { LINKS } from "@/shared/config";
-import { BoostyIcon, cx, PatreonIcon, Section } from "@/shared/ui";
+import { BoostyIcon, cx, Section } from "@/shared/ui";
 
 import { styles } from "./Support.styles";
 
@@ -23,17 +23,13 @@ export const Donate = () => {
     <Section id="donate" title={t("Donation")} testId={ROOT}>
       <div className={cx(styles.panel)} data-testid={`${ROOT}--panel`}>
         <p className={cx(styles.lead)}>
-          {t("A donation on Boosty or Patreon pays for the AI and the hours behind the voice")}
+          {t("A donation on Boosty pays for the AI and the hours behind the voice")}
         </p>
 
         <div className={cx(styles.row)}>
           <a className={cx(styles.btn)} href={LINKS.boosty} data-testid={`${ROOT}--boosty`} rel="noopener">
             <BoostyIcon size={16} />
             {"Boosty"}
-          </a>
-          <a className={cx(styles.btn)} href={LINKS.patreon} data-testid={`${ROOT}--patreon`} rel="noopener">
-            <PatreonIcon size={16} />
-            {"Patreon"}
           </a>
         </div>
 

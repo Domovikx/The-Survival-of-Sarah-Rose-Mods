@@ -8,8 +8,8 @@
 import type { Stats } from "./stats.types.ts";
 
 export const STATS = {
-    "updatedAt": "2026-12-13T05:41:06.621Z",
-    "packTag": "v2026.12.03-0732",
+    "updatedAt": "2026-12-14T06:22:34.173Z",
+    "packTag": "v2026.12.14-0913",
     "langs": [
       "en",
       "zh",

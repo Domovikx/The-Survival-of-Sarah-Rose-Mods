@@ -145,7 +145,7 @@ export const Downloads = () => {
 
         <div className={cx(styles.shared)}>
           <p className={cx(styles.chipsLabel)}>{t(
-              "Voice packs — one per language (optional). EN is the complete voice-over (68,357 lines); the other 10 packs are demo (1,171–1,397 lines):",
+              "Voice packs — one per language (optional). English and Russian are complete voice-overs (68,357 lines each); the other 9 packs are demo (1,171–1,284 lines):",
             )}</p>
           <div className={cx(styles.chips)}>
             {LANGS.map((code) => (

@@ -26,6 +26,12 @@ export const VoiceDemand = () => {
           )}
         </p>
 
+        <p className={cx(styles.lead)} data-testid={`${ROOT}--ready`}>
+          {t(
+            "English and Russian are already fully voiced — the vote is about the other nine languages.",
+          )}
+        </p>
+
         <div className={cx(styles.row)}>
           <a className={cx(styles.link)} href={LINKS.steamThread} data-testid={`${ROOT}--steam`}>
             {t("Write your language in the Steam discussions")}

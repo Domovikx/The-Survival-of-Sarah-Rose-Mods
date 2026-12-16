@@ -58,6 +58,7 @@
 | `2026-11-13-single-file-installer.md`            | READY  | Реализация: один install.exe с GUI (EN) — качает нужные архивы сам, ставит/обновляет/удаляет, манифест версий/хэшей, только Steam-версия |
 | `2026-11-14-steam-guide-and-dist-refresh.md`     | READY  | Гайд Steam + канал распространения (Nexus/релиз) + пересборка .7z — берём после доводки zh                                               |
 | `2026-11-19-dispatch-audio-dubbing-research.md`  | DONE   | Ресёрч: дубляж Dispatch — клон голоса, точная длительность, эмоция из аудио; вердикт «НЕ ДЕЛАЕМ»                                         |
+| `2026-12-14-release-and-content-refresh.md`      | DOING  | Обновить релиз и контент после полной RU-озвучки: тег/ассеты, сайт, README, Steam/Nexus/Boosty/Ko-fi — локально, без публикаций          |
 
 ## Архив (переложено в `tasks/archive/` 2026-10-24)
 

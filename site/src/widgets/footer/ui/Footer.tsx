@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
 
 import { FEATURES, LINKS } from "@/shared/config";
-import { BoostyIcon, Container, cx, GitHubIcon, PatreonIcon, SteamIcon } from "@/shared/ui";
+import { BoostyIcon, Container, cx, GitHubIcon, SteamIcon } from "@/shared/ui";
 
 import { styles } from "./Footer.styles";
 
@@ -33,17 +33,6 @@ export const Footer = () => {
             >
               <BoostyIcon size={15} />
               {"Boosty"}
-            </a>
-          </li>
-          <li>
-            <a
-              className={cx(styles.link)}
-              href={LINKS.patreon}
-              data-testid={`${ROOT}--link-patreon`}
-              rel="noopener"
-            >
-              <PatreonIcon size={15} />
-              {"Patreon"}
             </a>
           </li>
           <li>

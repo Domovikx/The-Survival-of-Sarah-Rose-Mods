@@ -1,24 +1,24 @@
 # The Survival of Sarah Rose — AI Voice Pack & Localization (unofficial patch)
 
-Fan-made **localization into 11 languages** and an **AI voice-over** (full English,
-demo scope for the other 10 languages) for
+Fan-made **localization into 11 languages** and an **AI voice-over** (full English and
+Russian, demo scope for the other 9 languages) for
 **The Survival of Sarah Rose** (Ren'Py, Steam). The patch adds only its own folder to
 the game — no game files are touched or redistributed.
 
-|                            |                                                                                      |
-| -------------------------- | ------------------------------------------------------------------------------------ |
-| **Landing (presentation)** | <https://domovikx.github.io/The-Survival-of-Sarah-Rose-Mods/>                        |
-| **Downloads (only here)**  | <https://github.com/Domovikx/The-Survival-of-Sarah-Rose-Mods/releases/latest>        |
-| **Steam guide**            | <https://steamcommunity.com/sharedfiles/filedetails/?id=3851658969>                  |
-| **Support**                | [Boosty](https://boosty.to/domovikx) · [Patreon](https://www.patreon.com/c/domovikx) |
-| **License**                | [CC BY-NC 4.0](LICENSE) — non-commercial, attribution, 18+                           |
+|                            |                                                                               |
+| -------------------------- | ----------------------------------------------------------------------------- |
+| **Landing (presentation)** | <https://domovikx.github.io/The-Survival-of-Sarah-Rose-Mods/>                 |
+| **Downloads (only here)**  | <https://github.com/Domovikx/The-Survival-of-Sarah-Rose-Mods/releases/latest> |
+| **Steam guide**            | <https://steamcommunity.com/sharedfiles/filedetails/?id=3851658969>           |
+| **Support**                | [Boosty](https://boosty.to/domovikx)                                          |
+| **License**                | [CC BY-NC 4.0](LICENSE) — non-commercial, attribution, 18+                    |
 
 ## What you get
 
 - **Text** — 10 languages fully translated: `ru zh es pt de ja fr pl ko it` (69,120 lines each, the whole story). English is the original.
-- **Voice** — AI voice acting (synthetic, cloned voices): **full English — 68 357 lines, the whole story**; demo scope in the other 10 languages (1 171–1 397 lines each). 77 distinct voices, emotion matched to the scene.
+- **Voice** — AI voice acting (synthetic, cloned voices): **full English and Russian — 68 357 lines each, the whole story**; demo scope in the other 9 languages (1 171–1 284 lines each). 77 distinct voices, emotion matched to the scene.
 - **Fonts** — Literata + Noto CJK subsets (SIL OFL), shipped with the core pack so the translated text renders correctly.
-- **Format** — Opus 24 kbps mono — the English pack is ~795 MB, demo packs are 15.6–21.3 MB per language.
+- **Format** — Opus 24 kbps mono — the full English pack is ~833 MB, the Russian pack ~917 MB, demo packs are 16–22 MB per language.
 
 Everything lives in `mods/tssr-ai-voice-pack/` plus one service file
 `environment.txt` in the game root (the engine's search-path contract), so other
@@ -103,19 +103,20 @@ Contributor/maintainer notes: [`AGENTS.md`](AGENTS.md).
 
 # Русская версия (кратко)
 
-Фанатский патч: **перевод на 10 языков** и **полная AI-озвучка на английском**
-для **The Survival of Sarah Rose**. Остальные 10 языков озвучены демо-паками.
+Фанатский патч: **перевод на 10 языков** и **полная AI-озвучка на английском и
+русском** для **The Survival of Sarah Rose**. Остальные 9 языков озвучены
+демо-паками.
 
-|           |                                                                                      |
-| --------- | ------------------------------------------------------------------------------------ |
-| Лендинг   | <https://domovikx.github.io/The-Survival-of-Sarah-Rose-Mods/>                        |
-| Скачать   | <https://github.com/Domovikx/The-Survival-of-Sarah-Rose-Mods/releases/latest>        |
-| Гайд      | <https://steamcommunity.com/sharedfiles/filedetails/?id=3851658969>                  |
-| Поддержка | [Boosty](https://boosty.to/domovikx) · [Patreon](https://www.patreon.com/c/domovikx) |
+|           |                                                                               |
+| --------- | ----------------------------------------------------------------------------- |
+| Лендинг   | <https://domovikx.github.io/The-Survival-of-Sarah-Rose-Mods/>                 |
+| Скачать   | <https://github.com/Domovikx/The-Survival-of-Sarah-Rose-Mods/releases/latest> |
+| Гайд      | <https://steamcommunity.com/sharedfiles/filedetails/?id=3851658969>           |
+| Поддержка | [Boosty](https://boosty.to/domovikx)                                          |
 
 - **Текст:** все 10 языков — полностью, по 69 120 строк (английский — оригинал).
-- **Озвучка:** английский — полностью, 68 357 реплик; остальные 10 языков — демо,
-  1 171–1 397 реплик. 77 голосов, эмоция под сцену, Opus 24 кбит/с.
+- **Озвучка:** английский и русский — полностью, по 68 357 реплик; остальные
+  9 языков — демо, 1 171–1 284 реплики. 77 голосов, эмоция под сцену, Opus 24 кбит/с.
 - **Установка:** скачать менеджер (`Sarah-Rose-Mod-Manager-*.exe`) из последнего
   релиза и нажать «Install» — он поставит ядро и выбранные языки. Вручную:
   распаковать `TSSR-AI-Voice-Pack-main.7z` (7-Zip) в папку игры (где

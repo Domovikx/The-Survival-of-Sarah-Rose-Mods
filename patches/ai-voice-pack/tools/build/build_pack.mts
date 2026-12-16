@@ -158,8 +158,8 @@ WHAT IS IN THE DOWNLOADS
 
   TSSR-AI-Voice-Pack-voice-<lang>.7z
       OPTIONAL. Voice acting for ONE language: en, ru, de, es, fr, it,
-      ja, ko, pl, pt, zh. The English pack is the COMPLETE voice-over
-      (68,357 lines); the other 10 are demo packs (1,171-1,397 lines).
+      ja, ko, pl, pt, zh. English and Russian are COMPLETE voice-overs
+      (68,357 lines each); the other 9 languages are demo packs.
 
 The packs are kept separate on purpose: all voice packs together would be
 over a gigabyte. Install the core first, then any voices.

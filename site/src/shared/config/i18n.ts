@@ -98,7 +98,7 @@ export const syncDocumentMeta = (): void => {
     description.setAttribute(
       "content",
       tPhrase(
-        "Unofficial fan patch: full text translation into 10 languages, a complete English AI voice-over and demo voice acting in 10 more languages. Free, 18+.",
+        "Unofficial fan patch: full text translation into 10 languages, complete English and Russian AI voice-overs and demo voice acting in 9 more languages. Free, 18+.",
       ),
     );
 };

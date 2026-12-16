@@ -71,14 +71,11 @@ export const VoiceProgress = () => {
         </div>
 
         <p className={cx(styles.note)} data-testid={`${ROOT}--snapshot`}>
-          {t(
-            "Snapshot from {{date}}. Recording runs continuously, so by the time you read this the counters are already higher.",
-            { date: when },
-          )}
+          {t("Snapshot from {{date}}. This is a fixed snapshot, not a live counter.", { date: when })}
         </p>
         <p className={cx(styles.note)} data-testid={`${ROOT}--demo`}>
           {t(
-            "English is fully voiced: 68,357 lines. Demo packs for the other 10 languages cover 1,171–1,397 lines; the next full voice-over goes by vote order below.",
+            "English and Russian are fully voiced: 68,357 lines each. Demo packs for the other 9 languages cover 1,171–1,284 lines; the next full voice-over goes by vote order below.",
           )}
         </p>
       </div>

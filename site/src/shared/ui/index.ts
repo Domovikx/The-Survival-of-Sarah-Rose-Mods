@@ -10,7 +10,6 @@ export {
   MicIcon,
   MoonIcon,
   PauseIcon,
-  PatreonIcon,
   PlayIcon,
   SteamIcon,
   SunIcon,

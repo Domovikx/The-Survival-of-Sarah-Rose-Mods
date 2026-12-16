@@ -6,7 +6,8 @@ export const STORAGE_KEYS = {
 
 export const LINKS = {
   // Каналы 2026-12-03: лендинг — хаб, скачивание — GitHub Releases, спрос —
-  // руководство Steam, поддержка — Boosty (Patreon появится позже).
+  // руководство Steam, поддержка — Boosty (Patreon снят с лендинга 2026-12-16:
+  // выплат для Беларуси нет, оставляем ненавязчиво только Boosty).
   // Nexus и Ko-fi депрекейтнуты: ссылок на них в бандле быть не должно.
   github: "https://github.com/Domovikx/The-Survival-of-Sarah-Rose-Mods",
   issues: "https://github.com/Domovikx/The-Survival-of-Sarah-Rose-Mods/issues",
@@ -16,6 +17,5 @@ export const LINKS = {
   /** Обсуждение в хабе игры — работает, пока гайд скрыт модерацией. */
   steamThread: "https://steamcommunity.com/app/2166470/discussions/0/567052848807058683/",
   boosty: "https://boosty.to/domovikx",
-  patreon: "https://www.patreon.com/c/domovikx",
   license: "https://creativecommons.org/licenses/by-nc/4.0/",
 } as const;

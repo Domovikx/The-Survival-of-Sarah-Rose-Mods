@@ -243,3 +243,41 @@ sha256 отличаются от первой загрузки в 08:5x.
 Каналы 2026-12-03: лендинг — хаб, GitHub Releases — скачивание, руководство
 Steam — вход (`sharedfiles/filedetails/?id=3851658969`, обновлено), Boosty —
 поддержка. Nexus и Ko-fi депрекейтнуты, ссылок на них в бандле нет.
+
+## Локальная сборка v2026.12.14-0913 — 12 ассетов (2026-12-14)
+
+**НЕ опубликована**: собрано локально, ждёт команды владельца (без сети, без
+push). Главное: **RU — полный пакет** (68 361 реплика, второй полный язык после
+EN); остальные 9 языков — демо. EN: 68 354 файла (3 реплики делят файлы с
+соседями). Версия пакета `2026.12.14-0913`, тег `v2026.12.14-0913`
+(`TSSR_PACK_VERSION=2026.12.14-0913 npm run build:pack`).
+
+- Сборка: 12 архивов, каждый прошёл `7z t` (полная распаковка + CRC) внутри
+  `writeArchive`; дополнительно вручную перепроверены `main`, `voice-ru`,
+  `voice-en` — «Everything is Ok».
+- Состав RU-архива: 68 363 файла = 68 361 opus + `fomod/info.xml` +
+  `fomod/ModuleConfig.xml`; EN — 68 356 (68 354 opus + 2 fomod).
+- `README.txt` внутри main обновлён фактом: «English and Russian are COMPLETE
+  voice-overs (68,357 lines each); the other 9 are demo packs».
+
+| Ассет                          | Байт      | sha256                                                             |
+| ------------------------------ | --------- | ------------------------------------------------------------------ |
+| TSSR-AI-Voice-Pack-main.7z     | 18854035  | `367aeed9fcb469abd3f81ed1f7751fced7a5826c66d961e2ddee0ef99e95a740` |
+| TSSR-AI-Voice-Pack-voice-de.7z | 18535592  | `a1cb84e506f090615ae848405b2a62ac2d66fed8414a5e75c19d334ad1955fd1` |
+| TSSR-AI-Voice-Pack-voice-en.7z | 833059289 | `5e0f1308544649174c32ea8c1701574506fe0a1fa6cb9913a496a4f55f4aab85` |
+| TSSR-AI-Voice-Pack-voice-es.7z | 17275963  | `1fd36dd467108e2b958ba5f318f098b2ceb1129b13ee6c67f68e0aeb7ee38431` |
+| TSSR-AI-Voice-Pack-voice-fr.7z | 16393442  | `50fa4eb91e865ffee717cc35580e64dc1f22cccec6a407e0e5ec95355e93734a` |
+| TSSR-AI-Voice-Pack-voice-it.7z | 18345247  | `8d00592052cc7853bf35d04706282f0a817f69aa1ae22d9363bf363a4810db63` |
+| TSSR-AI-Voice-Pack-voice-ja.7z | 22287147  | `3a0bffbe2dc03f8a32567cc0905507f2a186737a44675cc4d30af400dacb25c2` |
+| TSSR-AI-Voice-Pack-voice-ko.7z | 18980441  | `b4f98c0d3da776cd2d3b988df14ccb2b219ad991d3b84fc7746596b28662dbde` |
+| TSSR-AI-Voice-Pack-voice-pl.7z | 18008799  | `5016187b34a53b49b49ffce941b1a70cde6029de8cbd5ff3c7cc75d458c5fbb4` |
+| TSSR-AI-Voice-Pack-voice-pt.7z | 18714828  | `149c8804228a07503badc66a8ca47f6ef3f086cb5a5fdd8fb2b902fc308fe670` |
+| TSSR-AI-Voice-Pack-voice-ru.7z | 917253149 | `d35a893f2cd9707ee871c140c76fcfdec86259b58c072ec4f778ad4e0b5f75d4` |
+| TSSR-AI-Voice-Pack-voice-zh.7z | 17683679  | `429607e9038273b3d6983972d05ec03da178822a1e057f68187cb43dd0543ff8` |
+
+Итого дистрибутив: 1 935 391 611 байт (≈ 1.80 GiB) в 12 архивах.
+Инсталлятор `Sarah-Rose-Mod-Manager-v2026.12.14-0913.exe`: на момент сборки
+пакетов **не пересобран** — в `dist/` лежит exe от 2026-12-03; менеджер качает
+ассеты через `releases/latest`, поэтому бинарь версией не связан, но имя файла
+в релизе должно совпадать с `installerAsset(PACK.tag)` (переименовать или
+пересобрать Tauri перед публикацией — см. задачу).
